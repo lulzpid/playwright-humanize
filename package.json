@@ -1,0 +1,49 @@
+{
+  "name": "@nicoandmee/playwright-humanize",
+  "version": "0.1.0",
+  "description": "Humanizer functions for Playwright — mistakes, jittered key delays, space pauses",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "peerDependencies": {
+    "playwright": ">=1.30"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "playwright": "^1.49.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "keywords": [
+    "playwright",
+    "humanize",
+    "automation",
+    "anti-bot",
+    "typing",
+    "human"
+  ],
+  "license": "MIT",
+  "author": "Nico Kokonas <nico@nicomee.com>",
+  "repository": "git+https://git.sr.ht/~nicoandmee/playwright-humanize",
+  "homepage": "https://git.sr.ht/~nicoandmee/playwright-humanize"
+}
